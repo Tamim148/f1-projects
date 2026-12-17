@@ -1,0 +1,3631 @@
+[
+ {
+  "Race":"2023 Abu Dhabi Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   15.0,
+   36.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   22.0
+  ]
+ },
+ {
+  "Race":"2023 Austrian Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   14.0,
+   42.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   23.0,
+   46.0
+  ]
+ },
+ {
+  "Race":"2023 Azerbaijan Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   10.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.0
+  ]
+ },
+ {
+  "Race":"2023 Bahrain Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   13.0,
+   31.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   22.0
+  ]
+ },
+ {
+  "Race":"2023 Belgian Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   8.0,
+   25.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   22.0
+  ]
+ },
+ {
+  "Race":"2023 British Grand Prix",
+  "Method":"Pace only",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   31.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   23.0
+  ]
+ },
+ {
+  "Race":"2023 Canadian Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   12.0,
+   37.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   22.0,
+   45.0
+  ]
+ },
+ {
+  "Race":"2023 Hungarian Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   16.0,
+   42.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   21.0,
+   42.0
+  ]
+ },
+ {
+  "Race":"2023 Italian Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   20.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   24.0
+  ]
+ },
+ {
+  "Race":"2023 Japanese Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   14.5,
+   34.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   22.0
+  ]
+ },
+ {
+  "Race":"2023 Las Vegas Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   20.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   21.0
+  ]
+ },
+ {
+  "Race":"2023 Mexico City Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   25.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   22.0,
+   44.0
+  ]
+ },
+ {
+  "Race":"2023 Miami Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   20.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.0
+  ]
+ },
+ {
+  "Race":"2023 Saudi Arabian Grand Prix",
+  "Method":"Pace only",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   17.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   17.0
+  ]
+ },
+ {
+  "Race":"2023 Singapore Grand Prix",
+  "Method":"Pace only",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   20.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   24.0
+  ]
+ },
+ {
+  "Race":"2023 Spanish Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   16.5,
+   39.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   22.0,
+   44.0
+  ]
+ },
+ {
+  "Race":"2023 S\u00e3o Paulo Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   25.0,
+   51.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   22.0,
+   44.0
+  ]
+ },
+ {
+  "Race":"2023 United States Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   17.0,
+   35.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   23.0
+  ]
+ },
+ {
+  "Race":"2024 Abu Dhabi Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   22.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   23.0
+  ]
+ },
+ {
+  "Race":"2024 Australian Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   9.0,
+   36.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.0
+  ]
+ },
+ {
+  "Race":"2024 Austrian Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   20.0,
+   44.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   23.0,
+   46.0
+  ]
+ },
+ {
+  "Race":"2024 Azerbaijan Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   15.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.0
+  ]
+ },
+ {
+  "Race":"2024 Bahrain Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   12.0,
+   34.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   24.0
+  ]
+ },
+ {
+  "Race":"2024 Belgian Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   11.0,
+   28.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   21.0
+  ]
+ },
+ {
+  "Race":"2024 Chinese Grand Prix",
+  "Method":"Pace only",
+  "Green":false,
+  "RealStops":2,
+  "RealLaps":[
+   11.5,
+   23.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   24.0
+  ]
+ },
+ {
+  "Race":"2024 Dutch Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   29.5
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   22.0,
+   44.0
+  ]
+ },
+ {
+  "Race":"2024 Emilia Romagna Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   25.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   26.0
+  ]
+ },
+ {
+  "Race":"2024 Hungarian Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   16.0,
+   45.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   20.0,
+   45.0
+  ]
+ },
+ {
+  "Race":"2024 Italian Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   16.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   25.0
+  ]
+ },
+ {
+  "Race":"2024 Japanese Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   15.0,
+   33.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   23.0
+  ]
+ },
+ {
+  "Race":"2024 Las Vegas Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   11.0,
+   30.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.0
+  ]
+ },
+ {
+  "Race":"2024 Mexico City Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   30.5
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   22.0,
+   44.0
+  ]
+ },
+ {
+  "Race":"2024 Miami Grand Prix",
+  "Method":"Pace only",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   25.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   21.0
+  ]
+ },
+ {
+  "Race":"2024 Qatar Grand Prix",
+  "Method":"Pace only",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   35.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   22.0
+  ]
+ },
+ {
+  "Race":"2024 Saudi Arabian Grand Prix",
+  "Method":"Pace only",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   7.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   18.0
+  ]
+ },
+ {
+  "Race":"2024 Singapore Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   29.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   20.0,
+   40.0
+  ]
+ },
+ {
+  "Race":"2024 Spanish Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   15.5,
+   39.5
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   20.0,
+   40.0
+  ]
+ },
+ {
+  "Race":"2024 United States Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   26.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   26.0
+  ]
+ },
+ {
+  "Race":"2023 Abu Dhabi Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   15.0,
+   36.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   19.0
+  ]
+ },
+ {
+  "Race":"2023 Austrian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   14.0,
+   42.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   21.0,
+   45.0
+  ]
+ },
+ {
+  "Race":"2023 Azerbaijan Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   10.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   18.0
+  ]
+ },
+ {
+  "Race":"2023 Bahrain Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   13.0,
+   31.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   19.0
+  ]
+ },
+ {
+  "Race":"2023 Belgian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   8.0,
+   25.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   17.5
+  ]
+ },
+ {
+  "Race":"2023 British Grand Prix",
+  "Method":"Pace + track position",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   31.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.0
+  ]
+ },
+ {
+  "Race":"2023 Canadian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   12.0,
+   37.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   22.0,
+   43.0
+  ]
+ },
+ {
+  "Race":"2023 Hungarian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   16.0,
+   42.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   28.5
+  ]
+ },
+ {
+  "Race":"2023 Italian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   20.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   19.5
+  ]
+ },
+ {
+  "Race":"2023 Japanese Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   14.5,
+   34.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   18.5
+  ]
+ },
+ {
+  "Race":"2023 Las Vegas Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   20.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   17.5
+  ]
+ },
+ {
+  "Race":"2023 Mexico City Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   25.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   30.0
+  ]
+ },
+ {
+  "Race":"2023 Miami Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   20.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   18.5
+  ]
+ },
+ {
+  "Race":"2023 Saudi Arabian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   17.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   17.0
+  ]
+ },
+ {
+  "Race":"2023 Singapore Grand Prix",
+  "Method":"Pace + track position",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   20.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   21.0
+  ]
+ },
+ {
+  "Race":"2023 Spanish Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   16.5,
+   39.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   22.0
+  ]
+ },
+ {
+  "Race":"2023 S\u00e3o Paulo Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   25.0,
+   51.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   25.5
+  ]
+ },
+ {
+  "Race":"2023 United States Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   17.0,
+   35.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   17.5
+  ]
+ },
+ {
+  "Race":"2024 Abu Dhabi Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   22.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   18.5
+  ]
+ },
+ {
+  "Race":"2024 Australian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   9.0,
+   36.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   17.0
+  ]
+ },
+ {
+  "Race":"2024 Austrian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   20.0,
+   44.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   21.0,
+   46.0
+  ]
+ },
+ {
+  "Race":"2024 Azerbaijan Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   15.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   16.0
+  ]
+ },
+ {
+  "Race":"2024 Bahrain Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   12.0,
+   34.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   19.0
+  ]
+ },
+ {
+  "Race":"2024 Belgian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   11.0,
+   28.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   16.5
+  ]
+ },
+ {
+  "Race":"2024 Chinese Grand Prix",
+  "Method":"Pace + track position",
+  "Green":false,
+  "RealStops":2,
+  "RealLaps":[
+   11.5,
+   23.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   21.0
+  ]
+ },
+ {
+  "Race":"2024 Dutch Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   29.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   31.0
+  ]
+ },
+ {
+  "Race":"2024 Emilia Romagna Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   25.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   22.0
+  ]
+ },
+ {
+  "Race":"2024 Hungarian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   16.0,
+   45.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   29.0
+  ]
+ },
+ {
+  "Race":"2024 Italian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   16.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   21.0
+  ]
+ },
+ {
+  "Race":"2024 Japanese Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   15.0,
+   33.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.0
+  ]
+ },
+ {
+  "Race":"2024 Las Vegas Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   11.0,
+   30.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   16.0
+  ]
+ },
+ {
+  "Race":"2024 Mexico City Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   30.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   32.0
+  ]
+ },
+ {
+  "Race":"2024 Miami Grand Prix",
+  "Method":"Pace + track position",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   25.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   16.0
+  ]
+ },
+ {
+  "Race":"2024 Qatar Grand Prix",
+  "Method":"Pace + track position",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   35.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   19.0
+  ]
+ },
+ {
+  "Race":"2024 Saudi Arabian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   7.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   12.0
+  ]
+ },
+ {
+  "Race":"2024 Singapore Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   29.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   22.0
+  ]
+ },
+ {
+  "Race":"2024 Spanish Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   15.5,
+   39.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   26.0
+  ]
+ },
+ {
+  "Race":"2024 United States Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   26.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   21.5
+  ]
+ },
+ {
+  "Race":"2023 Abu Dhabi Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   15.0,
+   36.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   22.0
+  ]
+ },
+ {
+  "Race":"2023 Austrian Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   14.0,
+   42.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   22.0,
+   45.0
+  ]
+ },
+ {
+  "Race":"2023 Azerbaijan Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   10.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.0
+  ]
+ },
+ {
+  "Race":"2023 Bahrain Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   13.0,
+   31.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   22.0
+  ]
+ },
+ {
+  "Race":"2023 Belgian Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   8.0,
+   25.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   21.0
+  ]
+ },
+ {
+  "Race":"2023 British Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   31.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   21.0
+  ]
+ },
+ {
+  "Race":"2023 Canadian Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   12.0,
+   37.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   22.0,
+   44.0
+  ]
+ },
+ {
+  "Race":"2023 Hungarian Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   16.0,
+   42.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   20.0,
+   40.0
+  ]
+ },
+ {
+  "Race":"2023 Italian Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   20.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   24.0
+  ]
+ },
+ {
+  "Race":"2023 Japanese Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   14.5,
+   34.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   22.0
+  ]
+ },
+ {
+  "Race":"2023 Las Vegas Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   20.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   21.0
+  ]
+ },
+ {
+  "Race":"2023 Mexico City Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   25.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   23.0,
+   46.0
+  ]
+ },
+ {
+  "Race":"2023 Miami Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   20.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   17.0
+  ]
+ },
+ {
+  "Race":"2023 Saudi Arabian Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   17.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   13.0
+  ]
+ },
+ {
+  "Race":"2023 Singapore Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   20.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   25.0
+  ]
+ },
+ {
+  "Race":"2023 Spanish Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   16.5,
+   39.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   21.0,
+   43.0
+  ]
+ },
+ {
+  "Race":"2023 S\u00e3o Paulo Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   25.0,
+   51.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   20.0,
+   45.0
+  ]
+ },
+ {
+  "Race":"2023 United States Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   17.0,
+   35.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   25.0
+  ]
+ },
+ {
+  "Race":"2024 Abu Dhabi Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   22.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   24.0
+  ]
+ },
+ {
+  "Race":"2024 Australian Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   9.0,
+   36.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   15.0
+  ]
+ },
+ {
+  "Race":"2024 Austrian Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   20.0,
+   44.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   23.0,
+   46.0
+  ]
+ },
+ {
+  "Race":"2024 Azerbaijan Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   15.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   18.0
+  ]
+ },
+ {
+  "Race":"2024 Bahrain Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   12.0,
+   34.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   26.0
+  ]
+ },
+ {
+  "Race":"2024 Belgian Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   11.0,
+   28.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   22.0
+  ]
+ },
+ {
+  "Race":"2024 Chinese Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":false,
+  "RealStops":2,
+  "RealLaps":[
+   11.5,
+   23.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   24.0
+  ]
+ },
+ {
+  "Race":"2024 Dutch Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   29.5
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   22.0,
+   44.0
+  ]
+ },
+ {
+  "Race":"2024 Emilia Romagna Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   25.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   28.0
+  ]
+ },
+ {
+  "Race":"2024 Hungarian Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   16.0,
+   45.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   19.0,
+   44.0
+  ]
+ },
+ {
+  "Race":"2024 Italian Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   16.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   25.0
+  ]
+ },
+ {
+  "Race":"2024 Japanese Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   15.0,
+   33.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   25.0
+  ]
+ },
+ {
+  "Race":"2024 Las Vegas Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   11.0,
+   30.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   18.0
+  ]
+ },
+ {
+  "Race":"2024 Mexico City Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   30.5
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   23.0,
+   46.0
+  ]
+ },
+ {
+  "Race":"2024 Miami Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   25.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   19.0
+  ]
+ },
+ {
+  "Race":"2024 Qatar Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   35.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   21.0
+  ]
+ },
+ {
+  "Race":"2024 Saudi Arabian Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   7.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   15.0
+  ]
+ },
+ {
+  "Race":"2024 Singapore Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   29.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   20.0,
+   41.0
+  ]
+ },
+ {
+  "Race":"2024 Spanish Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   15.5,
+   39.5
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   20.0,
+   41.0
+  ]
+ },
+ {
+  "Race":"2024 United States Grand Prix",
+  "Method":"Pace only, curved wear",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   26.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   26.0
+  ]
+ },
+ {
+  "Race":"2023 Abu Dhabi Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   15.0,
+   36.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   15.0,
+   39.0
+  ]
+ },
+ {
+  "Race":"2023 Austrian Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   14.0,
+   42.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   13.0
+  ]
+ },
+ {
+  "Race":"2023 Azerbaijan Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   10.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.0
+  ]
+ },
+ {
+  "Race":"2023 Bahrain Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   13.0,
+   31.0
+  ],
+  "SimStops":3,
+  "SimLaps":[
+   14.5,
+   33.0,
+   44.5
+  ]
+ },
+ {
+  "Race":"2023 Belgian Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   8.0,
+   25.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   13.0,
+   28.5
+  ]
+ },
+ {
+  "Race":"2023 British Grand Prix",
+  "Method":"Repeat history",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   31.5
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   19.0,
+   39.0
+  ]
+ },
+ {
+  "Race":"2023 Canadian Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   12.0,
+   37.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   19.0,
+   45.0
+  ]
+ },
+ {
+  "Race":"2023 Hungarian Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   16.0,
+   42.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   16.0,
+   46.0
+  ]
+ },
+ {
+  "Race":"2023 Italian Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   20.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   22.6132075472,
+   45.2264150943
+  ]
+ },
+ {
+  "Race":"2023 Japanese Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   14.5,
+   34.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   15.0224025974,
+   34.9565392354
+  ]
+ },
+ {
+  "Race":"2023 Las Vegas Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   20.5
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   14.1720779221,
+   32.9778672032
+  ]
+ },
+ {
+  "Race":"2023 Mexico City Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   25.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   35.5
+  ]
+ },
+ {
+  "Race":"2023 Miami Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   20.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   26.5
+  ]
+ },
+ {
+  "Race":"2023 Saudi Arabian Grand Prix",
+  "Method":"Repeat history",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   17.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   16.0
+  ]
+ },
+ {
+  "Race":"2023 Singapore Grand Prix",
+  "Method":"Repeat history",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   20.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   17.5733766234,
+   40.892555332
+  ]
+ },
+ {
+  "Race":"2023 Spanish Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   16.5,
+   39.0
+  ],
+  "SimStops":3,
+  "SimLaps":[
+   12.0,
+   31.0,
+   50.5
+  ]
+ },
+ {
+  "Race":"2023 S\u00e3o Paulo Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   25.0,
+   51.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   24.0,
+   47.0
+  ]
+ },
+ {
+  "Race":"2023 United States Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   17.0,
+   35.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   13.0,
+   34.0
+  ]
+ },
+ {
+  "Race":"2024 Abu Dhabi Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   22.5
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   15.0,
+   37.5
+  ]
+ },
+ {
+  "Race":"2024 Australian Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   9.0,
+   36.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   21.0
+  ]
+ },
+ {
+  "Race":"2024 Austrian Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   20.0,
+   44.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   13.0
+  ]
+ },
+ {
+  "Race":"2024 Azerbaijan Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   15.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   15.0
+  ]
+ },
+ {
+  "Race":"2024 Bahrain Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   12.0,
+   34.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   13.0,
+   31.0
+  ]
+ },
+ {
+  "Race":"2024 Belgian Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   11.0,
+   28.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   10.5,
+   26.75
+  ]
+ },
+ {
+  "Race":"2024 Chinese Grand Prix",
+  "Method":"Repeat history",
+  "Green":false,
+  "RealStops":2,
+  "RealLaps":[
+   11.5,
+   23.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   14.4827586207,
+   35.4622641509
+  ]
+ },
+ {
+  "Race":"2024 Dutch Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   29.5
+  ],
+  "SimStops":3,
+  "SimLaps":[
+   14.0,
+   39.0,
+   56.0
+  ]
+ },
+ {
+  "Race":"2024 Emilia Romagna Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   25.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   16.2931034483,
+   39.8950471698
+  ]
+ },
+ {
+  "Race":"2024 Hungarian Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   16.0,
+   45.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   16.0,
+   44.0
+  ]
+ },
+ {
+  "Race":"2024 Italian Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   16.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.7843137255
+  ]
+ },
+ {
+  "Race":"2024 Japanese Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   15.0,
+   33.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   14.5,
+   34.0
+  ]
+ },
+ {
+  "Race":"2024 Las Vegas Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   11.0,
+   30.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.5
+  ]
+ },
+ {
+  "Race":"2024 Mexico City Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   30.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   30.25
+  ]
+ },
+ {
+  "Race":"2024 Miami Grand Prix",
+  "Method":"Repeat history",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   25.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   23.25
+  ]
+ },
+ {
+  "Race":"2024 Qatar Grand Prix",
+  "Method":"Repeat history",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   35.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   14.7413793103,
+   36.0955188679
+  ]
+ },
+ {
+  "Race":"2024 Saudi Arabian Grand Prix",
+  "Method":"Repeat history",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   7.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   16.5
+  ]
+ },
+ {
+  "Race":"2024 Singapore Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   29.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.0
+  ]
+ },
+ {
+  "Race":"2024 Spanish Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   15.5,
+   39.5
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   16.5,
+   39.0
+  ]
+ },
+ {
+  "Race":"2024 United States Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   26.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   15.0,
+   34.5
+  ]
+ },
+ {
+  "Race":"2025 Abu Dhabi Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   19.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   24.0
+  ]
+ },
+ {
+  "Race":"2025 Austrian Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   19.5,
+   49.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   22.0,
+   44.0
+  ]
+ },
+ {
+  "Race":"2025 Azerbaijan Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   28.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.0
+  ]
+ },
+ {
+  "Race":"2025 Bahrain Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   12.5,
+   32.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   28.0
+  ]
+ },
+ {
+  "Race":"2025 Canadian Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   15.0,
+   47.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   21.0,
+   42.0
+  ]
+ },
+ {
+  "Race":"2025 Chinese Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   15.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   24.0
+  ]
+ },
+ {
+  "Race":"2025 Dutch Grand Prix",
+  "Method":"Pace only",
+  "Green":false,
+  "RealStops":2,
+  "RealLaps":[
+   23.0,
+   53.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   21.0,
+   42.0
+  ]
+ },
+ {
+  "Race":"2025 Emilia Romagna Grand Prix",
+  "Method":"Pace only",
+  "Green":false,
+  "RealStops":2,
+  "RealLaps":[
+   14.0,
+   46.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   31.0
+  ]
+ },
+ {
+  "Race":"2025 Hungarian Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   34.5
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   20.0,
+   45.0
+  ]
+ },
+ {
+  "Race":"2025 Italian Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   33.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   24.0
+  ]
+ },
+ {
+  "Race":"2025 Japanese Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   24.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   24.0
+  ]
+ },
+ {
+  "Race":"2025 Las Vegas Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   24.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.0
+  ]
+ },
+ {
+  "Race":"2025 Mexico City Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   35.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   22.0,
+   44.0
+  ]
+ },
+ {
+  "Race":"2025 Saudi Arabian Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   21.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   18.0
+  ]
+ },
+ {
+  "Race":"2025 Singapore Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   25.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   29.0
+  ]
+ },
+ {
+  "Race":"2025 Spanish Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":3,
+  "RealLaps":[
+   15.5,
+   41.5,
+   55.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   20.0,
+   41.0
+  ]
+ },
+ {
+  "Race":"2025 S\u00e3o Paulo Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   26.0,
+   47.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   23.0,
+   46.0
+  ]
+ },
+ {
+  "Race":"2025 United States Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   30.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   24.0
+  ]
+ },
+ {
+  "Race":"2025 Abu Dhabi Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   19.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   19.5
+  ]
+ },
+ {
+  "Race":"2025 Austrian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   19.5,
+   49.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   27.0
+  ]
+ },
+ {
+  "Race":"2025 Azerbaijan Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   28.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   15.0
+  ]
+ },
+ {
+  "Race":"2025 Bahrain Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   12.5,
+   32.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   22.0
+  ]
+ },
+ {
+  "Race":"2025 Canadian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   15.0,
+   47.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   28.0
+  ]
+ },
+ {
+  "Race":"2025 Chinese Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   15.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   18.5
+  ]
+ },
+ {
+  "Race":"2025 Dutch Grand Prix",
+  "Method":"Pace + track position",
+  "Green":false,
+  "RealStops":2,
+  "RealLaps":[
+   23.0,
+   53.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   25.0
+  ]
+ },
+ {
+  "Race":"2025 Emilia Romagna Grand Prix",
+  "Method":"Pace + track position",
+  "Green":false,
+  "RealStops":2,
+  "RealLaps":[
+   14.0,
+   46.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   23.5
+  ]
+ },
+ {
+  "Race":"2025 Hungarian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   34.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   29.5
+  ]
+ },
+ {
+  "Race":"2025 Italian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   33.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   19.5
+  ]
+ },
+ {
+  "Race":"2025 Japanese Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   24.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   18.5
+  ]
+ },
+ {
+  "Race":"2025 Las Vegas Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   24.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   16.0
+  ]
+ },
+ {
+  "Race":"2025 Mexico City Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   35.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   26.5
+  ]
+ },
+ {
+  "Race":"2025 Saudi Arabian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   21.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   14.0
+  ]
+ },
+ {
+  "Race":"2025 Singapore Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   25.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   25.0
+  ]
+ },
+ {
+  "Race":"2025 Spanish Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":3,
+  "RealLaps":[
+   15.5,
+   41.5,
+   55.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   32.0
+  ]
+ },
+ {
+  "Race":"2025 S\u00e3o Paulo Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   26.0,
+   47.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   28.0
+  ]
+ },
+ {
+  "Race":"2025 United States Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   30.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.0
+  ]
+ },
+ {
+  "Race":"2025 Abu Dhabi Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   19.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   15.0,
+   37.5
+  ]
+ },
+ {
+  "Race":"2025 Austrian Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   19.5,
+   49.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   16.7605633803,
+   42.3943661972
+  ]
+ },
+ {
+  "Race":"2025 Azerbaijan Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   28.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   15.0
+  ]
+ },
+ {
+  "Race":"2025 Bahrain Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   12.5,
+   32.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   12.5,
+   32.5
+  ]
+ },
+ {
+  "Race":"2025 Canadian Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   15.0,
+   47.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   15.5,
+   41.0
+  ]
+ },
+ {
+  "Race":"2025 Chinese Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   15.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   11.5,
+   23.0
+  ]
+ },
+ {
+  "Race":"2025 Dutch Grand Prix",
+  "Method":"Repeat history",
+  "Green":false,
+  "RealStops":2,
+  "RealLaps":[
+   23.0,
+   53.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   29.5
+  ]
+ },
+ {
+  "Race":"2025 Emilia Romagna Grand Prix",
+  "Method":"Repeat history",
+  "Green":false,
+  "RealStops":2,
+  "RealLaps":[
+   14.0,
+   46.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   25.0
+  ]
+ },
+ {
+  "Race":"2025 Hungarian Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   34.5
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   16.0,
+   45.0
+  ]
+ },
+ {
+  "Race":"2025 Italian Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   33.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   18.3921568627
+  ]
+ },
+ {
+  "Race":"2025 Japanese Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   24.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   14.75,
+   33.5
+  ]
+ },
+ {
+  "Race":"2025 Las Vegas Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   24.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.5
+  ]
+ },
+ {
+  "Race":"2025 Mexico City Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   35.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   30.5
+  ]
+ },
+ {
+  "Race":"2025 Saudi Arabian Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   21.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   16.0
+  ]
+ },
+ {
+  "Race":"2025 Singapore Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   25.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   24.5
+  ]
+ },
+ {
+  "Race":"2025 Spanish Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":3,
+  "RealLaps":[
+   15.5,
+   41.5,
+   55.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   16.0,
+   39.25
+  ]
+ },
+ {
+  "Race":"2025 S\u00e3o Paulo Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   26.0,
+   47.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   24.5,
+   49.0
+  ]
+ },
+ {
+  "Race":"2025 United States Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   30.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   15.0,
+   34.5
+  ]
+ },
+ {
+  "Race":"2026 Abu Dhabi Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   16.0,
+   36.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   24.0
+  ]
+ },
+ {
+  "Race":"2026 Australian Grand Prix",
+  "Method":"Pace only",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   18.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.0
+  ]
+ },
+ {
+  "Race":"2026 Austrian Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   19.0,
+   45.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   22.0,
+   44.0
+  ]
+ },
+ {
+  "Race":"2026 Azerbaijan Grand Prix",
+  "Method":"Pace only",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   30.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.0
+  ]
+ },
+ {
+  "Race":"2026 Barcelona Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   14.0,
+   36.5
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   20.0,
+   41.0
+  ]
+ },
+ {
+  "Race":"2026 Belgian Grand Prix",
+  "Method":"Pace only",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   19.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.0
+  ]
+ },
+ {
+  "Race":"2026 British Grand Prix",
+  "Method":"Pace only",
+  "Green":false,
+  "RealStops":2,
+  "RealLaps":[
+   23.0,
+   47.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   22.0
+  ]
+ },
+ {
+  "Race":"2026 Chinese Grand Prix",
+  "Method":"Pace only",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   10.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   24.0
+  ]
+ },
+ {
+  "Race":"2026 Dutch Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   21.0,
+   47.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   21.0,
+   42.0
+  ]
+ },
+ {
+  "Race":"2026 Hungarian Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   20.0,
+   42.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   20.0,
+   45.0
+  ]
+ },
+ {
+  "Race":"2026 Japanese Grand Prix",
+  "Method":"Pace only",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   21.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   24.0
+  ]
+ },
+ {
+  "Race":"2026 Las Vegas Grand Prix",
+  "Method":"Pace only",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   19.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.0
+  ]
+ },
+ {
+  "Race":"2026 Mexico City Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   32.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   22.0,
+   44.0
+  ]
+ },
+ {
+  "Race":"2026 Miami Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   27.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   26.0
+  ]
+ },
+ {
+  "Race":"2026 Monaco Grand Prix",
+  "Method":"Pace only",
+  "Green":false,
+  "RealStops":2,
+  "RealLaps":[
+   43.0,
+   61.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   39.0
+  ]
+ },
+ {
+  "Race":"2026 Qatar Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   11.0,
+   33.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   28.0
+  ]
+ },
+ {
+  "Race":"2026 Singapore Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   31.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   29.0
+  ]
+ },
+ {
+  "Race":"2026 Spanish Grand Prix",
+  "Method":"Pace only",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   14.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   24.0
+  ]
+ },
+ {
+  "Race":"2026 United States Grand Prix",
+  "Method":"Pace only",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   23.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   24.0
+  ]
+ },
+ {
+  "Race":"2026 Abu Dhabi Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   16.0,
+   36.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   19.5
+  ]
+ },
+ {
+  "Race":"2026 Australian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   18.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   16.0
+  ]
+ },
+ {
+  "Race":"2026 Austrian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   19.0,
+   45.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   32.0
+  ]
+ },
+ {
+  "Race":"2026 Azerbaijan Grand Prix",
+  "Method":"Pace + track position",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   30.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   15.0
+  ]
+ },
+ {
+  "Race":"2026 Barcelona Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   14.0,
+   36.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   32.0
+  ]
+ },
+ {
+  "Race":"2026 Belgian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   19.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   16.0
+  ]
+ },
+ {
+  "Race":"2026 British Grand Prix",
+  "Method":"Pace + track position",
+  "Green":false,
+  "RealStops":2,
+  "RealLaps":[
+   23.0,
+   47.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   19.0
+  ]
+ },
+ {
+  "Race":"2026 Chinese Grand Prix",
+  "Method":"Pace + track position",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   10.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   18.5
+  ]
+ },
+ {
+  "Race":"2026 Dutch Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   21.0,
+   47.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   25.0
+  ]
+ },
+ {
+  "Race":"2026 Hungarian Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   20.0,
+   42.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   29.5
+  ]
+ },
+ {
+  "Race":"2026 Japanese Grand Prix",
+  "Method":"Pace + track position",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   21.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   18.5
+  ]
+ },
+ {
+  "Race":"2026 Las Vegas Grand Prix",
+  "Method":"Pace + track position",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   19.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   16.0
+  ]
+ },
+ {
+  "Race":"2026 Mexico City Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   32.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   26.5
+  ]
+ },
+ {
+  "Race":"2026 Miami Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   27.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   17.0
+  ]
+ },
+ {
+  "Race":"2026 Monaco Grand Prix",
+  "Method":"Pace + track position",
+  "Green":false,
+  "RealStops":2,
+  "RealLaps":[
+   43.0,
+   61.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   33.0
+  ]
+ },
+ {
+  "Race":"2026 Qatar Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   11.0,
+   33.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.5
+  ]
+ },
+ {
+  "Race":"2026 Singapore Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   31.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   25.0
+  ]
+ },
+ {
+  "Race":"2026 Spanish Grand Prix",
+  "Method":"Pace + track position",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   14.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   18.5
+  ]
+ },
+ {
+  "Race":"2026 United States Grand Prix",
+  "Method":"Pace + track position",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   23.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.0
+  ]
+ },
+ {
+  "Race":"2026 Abu Dhabi Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   16.0,
+   36.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   15.0,
+   37.5
+  ]
+ },
+ {
+  "Race":"2026 Australian Grand Prix",
+  "Method":"Repeat history",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   18.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   21.0
+  ]
+ },
+ {
+  "Race":"2026 Austrian Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   19.0,
+   45.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   17.0,
+   43.0
+  ]
+ },
+ {
+  "Race":"2026 Azerbaijan Grand Prix",
+  "Method":"Repeat history",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   30.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   15.0
+  ]
+ },
+ {
+  "Race":"2026 Barcelona Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   14.0,
+   36.5
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   16.0,
+   39.25
+  ]
+ },
+ {
+  "Race":"2026 Belgian Grand Prix",
+  "Method":"Repeat history",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   19.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   11.0,
+   28.0
+  ]
+ },
+ {
+  "Race":"2026 British Grand Prix",
+  "Method":"Repeat history",
+  "Green":false,
+  "RealStops":2,
+  "RealLaps":[
+   23.0,
+   47.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   31.5
+  ]
+ },
+ {
+  "Race":"2026 Chinese Grand Prix",
+  "Method":"Repeat history",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   10.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   11.5,
+   23.0
+  ]
+ },
+ {
+  "Race":"2026 Dutch Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   21.0,
+   47.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   29.5
+  ]
+ },
+ {
+  "Race":"2026 Hungarian Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   20.0,
+   42.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   16.0,
+   45.0
+  ]
+ },
+ {
+  "Race":"2026 Japanese Grand Prix",
+  "Method":"Repeat history",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   21.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   14.75,
+   33.5
+  ]
+ },
+ {
+  "Race":"2026 Las Vegas Grand Prix",
+  "Method":"Repeat history",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   19.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   20.5
+  ]
+ },
+ {
+  "Race":"2026 Mexico City Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   32.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   30.5
+  ]
+ },
+ {
+  "Race":"2026 Miami Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   27.5
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   25.0
+  ]
+ },
+ {
+  "Race":"2026 Monaco Grand Prix",
+  "Method":"Repeat history",
+  "Green":false,
+  "RealStops":2,
+  "RealLaps":[
+   43.0,
+   61.0
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   19.5,
+   48.4137931034
+  ]
+ },
+ {
+  "Race":"2026 Qatar Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":2,
+  "RealLaps":[
+   11.0,
+   33.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   35.0
+  ]
+ },
+ {
+  "Race":"2026 Singapore Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   31.0
+  ],
+  "SimStops":1,
+  "SimLaps":[
+   24.5
+  ]
+ },
+ {
+  "Race":"2026 Spanish Grand Prix",
+  "Method":"Repeat history",
+  "Green":false,
+  "RealStops":1,
+  "RealLaps":[
+   14.5
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   14.25,
+   35.3793103448
+  ]
+ },
+ {
+  "Race":"2026 United States Grand Prix",
+  "Method":"Repeat history",
+  "Green":true,
+  "RealStops":1,
+  "RealLaps":[
+   23.5
+  ],
+  "SimStops":2,
+  "SimLaps":[
+   15.0,
+   34.5
+  ]
+ }
+]

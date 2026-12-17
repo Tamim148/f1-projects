@@ -1,0 +1,230 @@
+{
+  "pass_pace": 1.5,
+  "place_value": 6.0,
+  "results": {
+    "tuning_2023_24": {
+      "Pace only": {
+        "green": {
+          "races": 31,
+          "stop_count_match": 0.5483870967741935,
+          "all_stops_within_3_laps": 0.1935483870967742,
+          "first_stop_error_laps": 6.306451612903226,
+          "first_stop_bias_laps": 4.306451612903226,
+          "bias_when_count_matches": 3.22
+        },
+        "all": {
+          "races": 38,
+          "stop_count_match": 0.6052631578947368,
+          "all_stops_within_3_laps": 0.18421052631578946,
+          "first_stop_error_laps": 6.5394736842105265,
+          "first_stop_bias_laps": 3.5657894736842106,
+          "bias_when_count_matches": 2.2580645161290325
+        }
+      },
+      "Pace + track position": {
+        "green": {
+          "races": 31,
+          "stop_count_match": 0.5161290322580645,
+          "all_stops_within_3_laps": 0.25806451612903225,
+          "first_stop_error_laps": 5.161290322580645,
+          "first_stop_bias_laps": 3.6451612903225805,
+          "bias_when_count_matches": 1.4473684210526316
+        },
+        "all": {
+          "races": 38,
+          "stop_count_match": 0.5789473684210527,
+          "all_stops_within_3_laps": 0.2631578947368421,
+          "first_stop_error_laps": 5.578947368421052,
+          "first_stop_bias_laps": 2.4210526315789473,
+          "bias_when_count_matches": -0.12
+        }
+      },
+      "Pace only, curved wear": {
+        "green": {
+          "races": 31,
+          "stop_count_match": 0.5483870967741935,
+          "all_stops_within_3_laps": 0.25806451612903225,
+          "first_stop_error_laps": 6.274193548387097,
+          "first_stop_bias_laps": 4.080645161290323,
+          "bias_when_count_matches": 2.74
+        },
+        "all": {
+          "races": 38,
+          "stop_count_match": 0.6052631578947368,
+          "all_stops_within_3_laps": 0.21052631578947367,
+          "first_stop_error_laps": 6.697368421052632,
+          "first_stop_bias_laps": 3.0921052631578947,
+          "bias_when_count_matches": 1.5161290322580645
+        }
+      },
+      "Repeat history": {
+        "green": {
+          "races": 31,
+          "stop_count_match": 0.6129032258064516,
+          "all_stops_within_3_laps": 0.2903225806451613,
+          "first_stop_error_laps": 4.7969271774099616,
+          "first_stop_bias_laps": -0.15693208901882588,
+          "bias_when_count_matches": 1.3149437276872664
+        },
+        "all": {
+          "races": 38,
+          "stop_count_match": 0.6052631578947368,
+          "all_stops_within_3_laps": 0.2894736842105263,
+          "first_stop_error_laps": 5.240072241754658,
+          "first_stop_bias_laps": -0.7978257948729605,
+          "bias_when_count_matches": 1.7488410647205086
+        }
+      }
+    },
+    "test_2025": {
+      "Pace only": {
+        "green": {
+          "races": 16,
+          "stop_count_match": 0.75,
+          "all_stops_within_3_laps": 0.125,
+          "first_stop_error_laps": 6.75,
+          "first_stop_bias_laps": -0.9375,
+          "bias_when_count_matches": -1.2333333333333334
+        },
+        "all": {
+          "races": 18,
+          "stop_count_match": 0.7222222222222222,
+          "all_stops_within_3_laps": 0.1111111111111111,
+          "first_stop_error_laps": 7.055555555555555,
+          "first_stop_bias_laps": 0.0,
+          "bias_when_count_matches": -1.8529411764705883
+        }
+      },
+      "Pace + track position": {
+        "green": {
+          "races": 16,
+          "stop_count_match": 0.6875,
+          "all_stops_within_3_laps": 0.125,
+          "first_stop_error_laps": 7.75,
+          "first_stop_bias_laps": -1.1875,
+          "bias_when_count_matches": -6.136363636363637
+        },
+        "all": {
+          "races": 18,
+          "stop_count_match": 0.6111111111111112,
+          "all_stops_within_3_laps": 0.1111111111111111,
+          "first_stop_error_laps": 7.527777777777778,
+          "first_stop_bias_laps": -0.4166666666666667,
+          "bias_when_count_matches": -6.136363636363637
+        }
+      },
+      "Repeat history": {
+        "green": {
+          "races": 16,
+          "stop_count_match": 0.625,
+          "all_stops_within_3_laps": 0.1875,
+          "first_stop_error_laps": 6.0998299848108255,
+          "first_stop_bias_laps": -5.9748299848108255,
+          "bias_when_count_matches": -3.9966366828421513
+        },
+        "all": {
+          "races": 18,
+          "stop_count_match": 0.5555555555555556,
+          "all_stops_within_3_laps": 0.16666666666666666,
+          "first_stop_error_laps": 6.394293319831845,
+          "first_stop_bias_laps": -4.338737764276289,
+          "bias_when_count_matches": -3.9966366828421513
+        }
+      }
+    },
+    "test_2026": {
+      "Pace only": {
+        "green": {
+          "races": 10,
+          "stop_count_match": 0.7,
+          "all_stops_within_3_laps": 0.5,
+          "first_stop_error_laps": 4.8,
+          "first_stop_bias_laps": 2.1,
+          "bias_when_count_matches": 0.6818181818181818
+        },
+        "all": {
+          "races": 19,
+          "stop_count_match": 0.7368421052631579,
+          "all_stops_within_3_laps": 0.47368421052631576,
+          "first_stop_error_laps": 4.947368421052632,
+          "first_stop_bias_laps": 1.894736842105263,
+          "bias_when_count_matches": 1.5277777777777777
+        }
+      },
+      "Pace + track position": {
+        "green": {
+          "races": 10,
+          "stop_count_match": 0.4,
+          "all_stops_within_3_laps": 0.0,
+          "first_stop_error_laps": 8.3,
+          "first_stop_bias_laps": 3.2,
+          "bias_when_count_matches": -6.375
+        },
+        "all": {
+          "races": 19,
+          "stop_count_match": 0.5789473684210527,
+          "all_stops_within_3_laps": 0.21052631578947367,
+          "first_stop_error_laps": 7.131578947368421,
+          "first_stop_bias_laps": 0.23684210526315788,
+          "bias_when_count_matches": -3.5454545454545454
+        }
+      },
+      "Repeat history": {
+        "green": {
+          "races": 10,
+          "stop_count_match": 0.7,
+          "all_stops_within_3_laps": 0.5,
+          "first_stop_error_laps": 6.05,
+          "first_stop_bias_laps": 0.85,
+          "bias_when_count_matches": -0.9318181818181817
+        },
+        "all": {
+          "races": 19,
+          "stop_count_match": 0.5789473684210527,
+          "all_stops_within_3_laps": 0.3684210526315789,
+          "first_stop_error_laps": 6.7631578947368425,
+          "first_stop_bias_laps": -1.605263157894737,
+          "bias_when_count_matches": -3.5835129310344827
+        }
+      }
+    }
+  },
+  "track_position_vs": {
+    "tuning_2023_24": {
+      "Pace only": {
+        "mean": -1.1451612903225807,
+        "low": -2.467741935483871,
+        "high": 0.27419354838709675
+      },
+      "Repeat history": {
+        "mean": 0.3643631451706832,
+        "low": -1.7121843590880335,
+        "high": 2.4258742889548164
+      }
+    },
+    "test_2025": {
+      "Pace only": {
+        "mean": 1.0,
+        "low": -1.84375,
+        "high": 3.75
+      },
+      "Repeat history": {
+        "mean": 1.6501700151891745,
+        "low": -1.6868562940140843,
+        "high": 5.01564150528169
+      }
+    },
+    "test_2026": {
+      "Pace only": {
+        "mean": 3.5,
+        "low": -0.65,
+        "high": 7.4
+      },
+      "Repeat history": {
+        "mean": 2.25,
+        "low": -2.95,
+        "high": 7.151249999999982
+      }
+    }
+  }
+}

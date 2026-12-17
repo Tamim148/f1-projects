@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Raw downloaded data (regenerable)
+data/raw/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

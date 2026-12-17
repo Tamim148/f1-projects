@@ -1,0 +1,20 @@
+[project]
+name = "tire-strategy"
+version = "0.1.0"
+description = "F1 tire degradation model and pit strategy simulator"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "lightgbm>=4.3",
+    "numpy>=2.0",
+    "pandas>=2.2.2",
+    "plotly>=5.22",
+    "pyarrow>=16",
+    "scikit-learn>=1.5",
+    "streamlit>=1.36",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.2"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
