@@ -46,7 +46,7 @@ uv run python data.py          # optional: download the laps again
 | [backtest.py](backtest.py) | Compares the simulated plans with the real ones |
 | [app.py](app.py) | The interactive page |
 
-[HOW_IT_WORKS.md](HOW_IT_WORKS.md) explains each step without assuming any machine learning knowledge.
+[docs/tire-strategy](../docs/tire-strategy/README.md) explains each step, how it was built, how to debug it and how to extend it, without assuming any machine learning knowledge.
 
 **Model.** Lap time is a driver's race pace, plus fuel, plus a tire offset, plus wear times tire age. Each circuit has its own adjustment, pulled toward the average by a ridge penalty. I chose settings by predicting each season from earlier ones. LightGBM and a curved wear model were also tested ([scores](results/model_scores.json)). The curved one fitted lap times slightly better, but it said old tires wear more slowly, probably because drivers only stay out on tires that are holding up, and it did not predict strategy any better.
 

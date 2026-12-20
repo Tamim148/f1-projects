@@ -12,6 +12,8 @@ Two drivers in the same car, on the same track, in the same session. Can a neura
 | [model.py](model.py) | A small 1D convolutional network (1D CNN), plus saliency (which points changed the answer) |
 | [train.py](train.py) | Trains on practice, tests on qualifying, compares with baselines, and draws a track map |
 
+The full write-up, including how it was built, how to debug it and how to extend it, is in [docs/teammate-telemetry](../docs/teammate-telemetry/README.md).
+
 **Data.** The data is fetched from the free per-season repositories by [TracingInsights](https://github.com/TracingInsights). FastF1 now needs a paid F1TV account. A lap is kept only if it has a valid time, does not start or end in the pits, has no deleted time, is run under green flags, and is within 3% of that driver's best in the session.
 
 **Why a distance grid.** Telemetry arrives about four times a second, so a faster lap has fewer samples. Placing every lap on the same 500 positions means point 120 is the same corner for every lap.
