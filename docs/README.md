@@ -16,7 +16,7 @@ Start here when you come back to this repo. Each project has its own folder with
 | --- | --- | --- |
 | Tire wear and pit strategy | [tire-strategy](tire-strategy/README.md) | Done: app, tests, results |
 | Teammates from telemetry (1D CNN) | [teammate-telemetry](teammate-telemetry/README.md) | Code done and tested on generated laps; real data not run yet |
-| Live win probability (GRU) | not started | Next, after the telemetry project |
+| Live win probability (GRU) | [win-probability](win-probability/README.md) | Code done and tested on generated races; real data not run yet |
 
 The original plan for all three is in [f1_ml_project_blueprints.md](../f1_ml_project_blueprints.md). Parts of it are out of date; see "Where we differ from the blueprint" below.
 
